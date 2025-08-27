@@ -1,4 +1,4 @@
-# Template Ambiente PHP Moderno
+# Ambiente PHP Moderno
 Template para criação de um ambiente de desenvolvimento no [**Codespaces**](https://github.com/features/codespaces) para execução dos exercícios do [**Curso de PHP Moderno**](https://www.cursoemvideo.com/curso/curso-de-php-moderno-modulo-01/) do **Curso em Vídeo** ministrado pelo professor [**@gustavoguanabara**](https://github.com/gustavoguanabara).
 
 ## 🛠️Ferramentas Instaladas:
